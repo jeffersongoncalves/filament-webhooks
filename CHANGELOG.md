@@ -22,6 +22,7 @@ All notable changes to this project will be documented in this file.
 
 ### Other
 
+- Prepare for Filament 6 (#51)
 - Auto-assign issues and pull requests
 
 ### Testing
