@@ -6,7 +6,7 @@ name: Changelog
 
 on:
   push:
-    branches: [3.x]
+    branches: [4.x]
   workflow_dispatch:
 
 permissions:
